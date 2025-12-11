@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aravind | Portfolio</title>
+
+    <style>
+        /* --- GLOBAL RESET --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.5;
+            color: #333;
+        }
+
+        /* --- HEADER --- */
+        header {
+            background: #fff;
+            padding: 1rem 3rem;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            z-index: 10;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: flex-end;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: brown;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* --- SECTIONS --- */
+        section {
+            min-height: 100vh;
+            padding-top: 80px; /* offset for fixed header */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        /* --- INTRO --- */
+        #intro {
+            background: url('Images/pinkbg.png') center/cover no-repeat;
+            color: #222;
+        }
+
+        .container {
+            max-width: 700px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .container img {
+            width: 260px;
+            max-width: 80%;
+            height: auto;
+            border-radius: 50%;
+            margin-bottom: 1.5rem;
+        }
+
+        .container h2 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            font-family: 'Lucida Sans', 'Lucida Grande', sans-serif;
+        }
+
+        .container p,
+        .container ul {
+            font-size: 1.2rem;
+            margin-top: 1rem;
+        }
+
+        /* --- ABOUT --- */
+        #about {
+            background: bisque;
+        }
+
+        #about h1 {
+            font-size: 2.5rem;
+        }
+
+        #about ul {
+            margin-top: 1rem;
+            text-align: left;
+        }
+
+        /* --- CONTACT --- */
+        #contact {
+            background: blanchedalmond;
+        }
+
+        #contact ul {
+            list-style: none;
+            margin-top: 1rem;
+            line-height: 2rem;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background: #eee;
+            font-size: 1rem;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            nav ul {
+                justify-content: center;
+            }
+
+            .container h2 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#intro">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="intro">
+            <div class="container">
+                <img src="Images/Aravind.jpg" alt="Aravind Photo" />
+                <h2>My name is Aravind</h2>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h1>About Me</h1>
+                <p>Cloud Engineer specializing in AWS and Azure Platform</p>
+                <ul>
+                    <li>As a Senior System Administrator, I am well-versed in Windows and Linux servers.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h1>Contact Me</h1>
+                <p>Please find my contact information below.</p>
+                <ul>
+                    <li>Email: ara.windb4r@gmail.com</li>
+                    <li>Blog: https://muthiram.wordpress.com/</li>
+                    <li>GitHub: https://github.com/arawindr</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 noclabs.is-a.dev</p>
+    </footer>
+</body>
+</html>
